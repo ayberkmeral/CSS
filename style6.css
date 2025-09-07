@@ -1,0 +1,22 @@
+body{
+    margin:0px
+}
+
+.box{
+    border:5px solid;
+    font-size:5em;
+    width:250px;
+    height: 250px;
+}
+
+#box1{
+    background-color: hsl(0, 100%, 60%);
+   margin: auto;
+
+}
+
+#box2{
+    background-color: hsla(0, 16%, 20%, 0.411);
+    margin:50px ;
+
+}

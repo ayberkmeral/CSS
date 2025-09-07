@@ -1,0 +1,35 @@
+h1::first-letter{
+    font: 2em;
+    font-style: italic;
+}
+
+p::first-line{
+    background-color: yellow;
+}
+
+p::selection{
+    color: rgb( rgb(42, 110, 42));
+    background-color: hsl(lightness);
+}
+
+#fruit li::before{
+    content: "$";
+}
+
+#apple::after{
+    content: " *" ;
+}
+
+#orange::after{
+    content: " #" ;
+}
+
+#banana::after{
+    content: " ½" ;
+}
+
+#fruit li::marker{
+    content: "&";
+    color: blue;
+    font-size: 1.2em;
+}

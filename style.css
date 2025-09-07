@@ -1,0 +1,29 @@
+body{
+    background-color: black;
+}
+h1{
+    color: white;
+}
+p{
+    color: white;
+}
+#p1{
+    color: red;
+}
+#p2{
+    color:yellow
+}
+#p3{
+    color:brown
+}
+#p4{
+    color:blue
+}
+
+.odd{ 
+    color: red;
+}
+
+.even{
+    color:blue
+}

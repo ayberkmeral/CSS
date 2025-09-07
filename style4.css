@@ -1,0 +1,23 @@
+h1{
+    border-style:solid ;
+    border-width: 3px;
+    border-color:hsl(200, 50%, 10%) ;
+    border-radius: 20px;
+    
+}
+
+h2{
+    border:3px solid hsl(262, 100%, 56%);
+    border-radius: 20px;
+
+}
+
+p{
+   border-bottom: 3px solid rgb(252, 28, 28);
+    border-top: 3px solid rgb(27, 23, 24);
+    border-left: 3px dotted rgb(20, 23, 24);
+    border-right: 3px dotted rgb(21, 23, 24);
+
+    border-radius: 10px;
+
+}
